@@ -1,0 +1,5 @@
+# 📝 Notities
+
+## 📅 21 maart 2023
+
+Rond vragen om een beter beeld te krijgen van hoe het nieuwe component er uit komt te zien.
