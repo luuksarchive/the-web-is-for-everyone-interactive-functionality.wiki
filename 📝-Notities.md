@@ -11,12 +11,14 @@ Het is de bedoeling dat een gebruiker een website kan toevoegen. Het maakt voor 
 ## 📅 06 april 2023
 
 Plannen
-- Algemene layout verbeteren op desktop
-- Detail pagina voor principes
-- Detail pagina voor partners
-- Start pagina leuker maken
-- Icons obv webfonts
-- Submenu inklapbaar
+- Algemene layout verbeteren op desktop.
+- Detail pagina voor principes.
+- Detail pagina voor partners.
+- Start pagina leuker maken.
+- Icons obv webfonts.
+- Submenu inklapbaar.
+- Message mooier ontwerpen.
+- Partners lijst gemiddelde score.
 
 Vragen
 - Menig over mobiel uiterlijk. Met name het menu aan de onderkant.
