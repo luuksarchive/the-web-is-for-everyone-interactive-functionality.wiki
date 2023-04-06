@@ -19,6 +19,7 @@ Plannen
 - Submenu inklapbaar.
 - Message mooier ontwerpen.
 - Partners lijst gemiddelde score.
+- Account pagina alvast invullen.
 
 Vragen
 - Menig over mobiel uiterlijk. Met name het menu aan de onderkant.
