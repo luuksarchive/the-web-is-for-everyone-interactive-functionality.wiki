@@ -8,6 +8,12 @@ Rond vragen om een beter beeld te krijgen van hoe het nieuwe component er uit ko
 
 Het is de bedoeling dat een gebruiker een website kan toevoegen. Het maakt voor nu niet uit of een gebruiker ingelogd is of niet.
 
+## 📅 24 maart 2023
+
+Code & design review.
+
+![MicrosoftTeams-image](https://user-images.githubusercontent.com/47314813/230360706-e70d1b50-1538-4417-8e4d-ae7ec44f6e53.png)
+
 ## 📅 06 april 2023
 
 Plannen
