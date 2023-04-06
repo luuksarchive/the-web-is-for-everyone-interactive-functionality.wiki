@@ -24,7 +24,7 @@ Plannen
 Vragen
 - Menig over mobiel uiterlijk. Met name het menu aan de onderkant.
 - Moet er op mobiel ook een logo te zien zijn of zijn de kleuren al genoeg om het merk over te brengen?
--- Logo moet er bij.
+- - Logo moet er bij.
 - Handige om een toolboard te hebben of gewoon alles los? Url is nu /toolboard/principes/ en anders zou het ook alleen /principes kunnen zijn.
--- Mag ik zelf bepalen. Ik wil zelf naar losse pagina's. 
+- - Mag ik zelf bepalen. Ik wil zelf naar losse pagina's. 
 
